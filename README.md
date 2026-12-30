@@ -12,9 +12,9 @@
   <a href="mailto:rashmikam.22@cse.mrt.ac.lk"><kbd>&nbsp;<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23db6d28&height=16" align="absmiddle" alt="">&nbsp; rashmikam.22@cse.mrt.ac.lk &nbsp;</kbd></a>
 </p>
 
+
 ```java
-public class Rashmika extends Dreamer
-        implements Designer {
+public class Rashmika extends Dreamer implements Designer {
 
     String[] focus = {
         "Backend development",
@@ -33,6 +33,7 @@ public class Rashmika extends Dreamer
     }
 }
 ```
+
 
 <h3 align="center">Dependencies</h3>
 
